@@ -1,0 +1,23 @@
+{
+  "name": "Pétala",
+  "short_name": "Pétala",
+  "description": "Rotina de skincare semanal, acompanhamento da pele no ciclo e lembretes gentis.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF6F1",
+  "theme_color": "#9B7BB8",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
